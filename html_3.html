@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Question Display</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #19444a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .body-after{
+      padding-top:120px;
+    }
+    .body-center{
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      height:100vh;
+    }
+
+    .question-container {
+      margin-top: 30px;
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      max-width: 600px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      
+    }
+
+    .question-div {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      width:500px;
+    }
+
+    .question-no-div {
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .question {
+      font-size: 18px;
+    }
+
+    .option-text {
+      margin-left: 10px;
+      font-size: 16px;
+    }
+
+    input[type="radio"] {
+      transform: scale(1.2);
+      margin-top: 3px;
+    }
+
+    .option-container {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      background-color: #e9f5ff;
+      border-radius: 6px;
+      padding: 8px 12px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .option-container:hover {
+      background-color: #d0eaff;
+    }
+    .quiz-code-input-field{
+      padding:10px;
+      border-radius:4px;
+      font-size: larger;
+      width:fit-content;
+      
+    }
+    .top-search-founder{
+      background-color:white;
+      margin-top:20px;
+      border-radius: 5px;
+    }
+    .top-search{
+      padding:10px;
+    }
+    .top-search:hover{
+      background-color: rgb(71, 187, 254);
+      color:white;
+
+
+    }
+    .header-section{
+      position:fixed;
+      top:0px;
+      left:0px;
+      right:0px;
+      height:80px;
+      display:flex;
+      align-items:center;
+      background-color:white;
+      padding:10px;
+      z-index:1000;
+    }
+    .logo{
+      width:100%;
+      height:80px;
+    }
+    .img-div{
+      width:140px;
+      margin-right:20px;
+    }
+    .middle-part{
+      display: flex;
+      flex:1;
+      justify-content: center;
+    }
+    .duration-section{
+      font-size: large;
+    }
+    .question-block {
+      margin-bottom: 30px;
+    }
+    .content-div{
+      display:flex;
+      justify-content: center;
+      gap:20px;
+    }
+    .sumbit-button{
+      padding:10px 20px 10px 20px;
+      font-size: large;
+      background-color: white;
+      border-radius: 4px;
+      border:none;
+      width:fit-content;
+      margin:0px auto;
+      display:block
+    }
+    .sumbit-button:hover{
+      color:white;
+      background-color: rgb(38, 121, 254);
+    }
+    .option-green-indicator{
+      background-color: #71fa71;
+    }
+    .option-green-indicator:hover{
+      background-color: #52f252;
+    }
+    .option-red-indicator{
+      background-color: rgb(250, 86, 68);
+
+    }
+    .option-red-indicator:hover{
+      background-color:rgb(255, 0, 0) ;
+    }
+    .body-padding{
+      padding-bottom:200px;
+    }
+    .score-div{
+      margin-top:20px;
+      background-color:white;
+      font-size: large;
+      font-weight: 700;
+      padding:10px 20px 10px 20px ;
+      border-radius:4px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="quiz-finder">
+    <input class="quiz-code-input-field js-quiz-code-input-field" placeholder="Enter your quiz code...">
+    <div class="top-search-founder js-top-search-founder"></div>
+  </div>
+
+
+  
+  <script src="scripts/html_3-script.js" type="module"></script>
+</body>
+</html>

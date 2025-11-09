@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<head>
+    <title>Project Quiz</title>
+    <style>
+        .content-div{
+            margin:0 auto;
+            width:500px;
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+        }
+        .input-div{
+            display:inline-block;
+            font-weight:bold;
+            font-size:large;
+        }
+        .input-el-no-of-q{
+            width:20px;
+            height:20px;
+            margin-left:5px;
+
+        }
+        .input-div-outlet{
+            margin-top:15px;
+            background-color:white;
+            padding:20px;
+            border-radius:10px;
+            width:70%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:5px 5px 15px rgba(0 , 0 , 0 , 0.7);
+
+        }
+        .question-div-outlet{
+            margin-top:15px;
+            background-color:white;
+            padding:20px;
+            border-radius:10px;
+            width:70%;
+            box-shadow:5px 5px 15px rgba(0 , 0 , 0 , 0.7);
+        }
+        .question-div{
+            display:inline-block;
+            font-weight:bold;
+            font-size:large;
+            margin-top:0px;
+        }
+        .question-textarea{
+            width:340px;
+            height:50px;
+            border:2px solid #19444a;
+            border-radius:4px;
+        }
+        .container{
+            margin-top:20px;
+            width:100%;
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+        }
+        .options-textarea{
+            width:340px;
+            height:30px;
+            border:2px solid #19444a;
+            border-radius:4px;
+        }
+        .pre-next-button{
+            text-align:center;
+            width:150px;
+            height:40px;
+            border-radius:8px;
+            border:none;
+            cursor:pointer;
+            background-color: white;
+            font-size: larger;
+            margin-top: 30px;
+            box-shadow: 5px 5px 15px rgba(0 , 0 , 0 , 0.7);
+        }
+        .pre-next-button:active{
+            background-color:black;
+            color:white;
+            
+        }
+        .option-selector-checkbox{
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            width:40px;
+            height:40px;
+            border-radius:20px;
+            background-color:white;
+            border:2px solid black;
+        }
+        .correct-option-selector-para{
+            font-weight:bold;
+            font-size:large;
+            margin-top:0px;
+            margin-bottom:0px;
+        }
+        .correct-option-selector-div{
+            margin-top:15px;
+            background-color:white;
+            padding:20px;
+            border-radius:10px;
+            width:70%;
+            box-shadow:5px 5px 15px rgba(0 , 0 , 0 , 0.7);
+
+        }
+        .option-selector-checkbox:checked{
+            background-color: black;
+        }
+        .option-selector-checkbox:checked + .option-label{
+            color:white;
+        }
+        .quiz-code-input-field{
+            width:200px;
+            border:2px solid black;
+            padding:5px;
+            border-radius:4px;
+        }
+        .publish-button{
+            width:150px;
+            height:40px;
+            border-radius:8px;
+            border:none;
+            cursor:pointer;
+            background-color: white;
+            font-size: larger;
+            margin-top: 30px;
+            box-shadow: 5px 5px 15px rgba(0 , 0 , 0 , 0.7);
+        }
+        .publish-button:active{
+            background-color:black;
+            color:white;
+            
+        }
+        .publish-div{
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+
+        }
+        .thumbs-up-img{
+            width:25px;
+            height:25px;
+        }
+        
+
+    </style>
+</head>
+<body style="font-family:Arial, Helvetica, sans-serif; background-color:#19444a;">
+    <div class="content-div js-content-div">
+        <div class="input-div-outlet">
+            <div class="input-div">Enter the number of questions :</div>
+            <input class="input-el-no-of-q">
+        </div>
+            
+        <div class="container">
+            <div class="question-div-outlet">
+                
+                    <p class="question-div js-question-para">
+                        1) Question:
+                    </p>
+                    
+                
+                <textarea placeholder="Enter your question here...." class="question-textarea js-question-textarea"></textarea>
+            </div>
+            
+            <div class="question-div-outlet">
+                <p class="question-div">
+                    Options:
+                </p>
+                <textarea placeholder="Enter option 1" class="options-textarea js-options-textarea"></textarea>
+                <textarea placeholder="Enter option 2" class="options-textarea js-options-textarea"></textarea>
+                <textarea placeholder="Enter option 3" class="options-textarea js-options-textarea"></textarea>
+                <textarea placeholder="Enter option 4" class="options-textarea js-options-textarea"></textarea>
+                </div>
+
+            </div>
+            <div class="correct-option-selector-div">
+                <p class="correct-option-selector-para">
+                    Select the correct option <img src="">:
+                </p>
+
+                <div style="
+                display:inline;
+                position:relative;
+                ">
+                    <input type="radio" class="option-selector-checkbox js-option-selector-checkbox" name="select-check-box" id="option-1" 
+                    data-option-value = "1">
+                    <label style="
+                    position:absolute;
+                    left:18px;
+                    bottom:15px;
+                    pointer-events:none;
+                    " for="option-1" class="option-label">1</label>
+                </div>
+                <div style="
+                display:inline;
+                position:relative;
+                ">
+                    <input type="radio" class="option-selector-checkbox js-option-selector-checkbox" name="select-check-box" id="option-1" data-option-value = "2">
+                    <label style="
+                    position:absolute;
+                    left:18px;
+                    bottom:15px;
+                    pointer-events:none;
+                    " for="option-1" class="option-label">2</label>
+                </div>
+                <div style="
+                display:inline;
+                position:relative;
+                ">
+                    <input type="radio" class="option-selector-checkbox js-option-selector-checkbox" name="select-check-box" id="option-1" data-option-value = "3">
+                    <label style="
+                    position:absolute;
+                    left:18px;
+                    bottom:15px;
+                    pointer-events:none;
+                    " for="option-1" class="option-label">3</label>
+                </div>
+                <div style="
+                display:inline;
+                position:relative;
+                ">
+                    <input type="radio" class="option-selector-checkbox js-option-selector-checkbox" name="select-check-box" id="option-1" data-option-value = "4">
+                    <label style="
+                    position:absolute;
+                    left:18px;
+                    bottom:15px;
+                    pointer-events:none;
+                    " for="option-1" class="option-label">4</label>
+                </div>
+
+                
+                
+            </div>
+            <div>
+                <button class="pre-next-button js-pre-button">
+                    <span style="font-size: larger;
+                    "><</span> Previous
+                </button>
+                <button class="pre-next-button js-next-button">
+                    Next <span style="font-size: larger;
+                    ">></span>
+                </button>
+            </div>
+
+        <!-- <button class="publish-button">Publish</button> -->
+    </div> 
+
+
+    <script type="module" src="scripts/html_1-script.js"></script>
+
+</body>                                                            

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<head>
+    <title>Project-quiz</title>
+    <style>
+        .bg-img-container{
+            position:fixed;
+            top:0;
+            bottom:0;
+            left:0;
+            right:0;
+        }
+        .bg-img{
+            width:100%;
+            height:100%;
+        }
+        .interface{
+            position:absolute;
+            top:0;
+            bottom:0;
+            left:0;
+            right:0;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+
+        }
+        .interface-div{
+            width:300px;
+            height:300px;
+            background-color:white ;
+            border-radius:10px;
+            box-shadow: 5px 5px 15px rgba(0 , 0, 0, 0.7);
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            
+        }
+        .celebration-img-class{
+            width:30px;
+            height:30px;
+            border-radius:10px;
+        }
+        .interface-title-div{
+            margin: 10px;
+            display:flex;
+            justify-content: center;
+            font-weight:bold;
+
+        }
+        .create-quiz-button{
+            margin-top:30px;
+            width:200px;
+            height:60px;
+            border-radius:8px;
+            border:none;
+            cursor:pointer;
+            background-color:#4CAF50;
+        }
+        .participate-button{
+            margin-top:20px;
+            width:200px;
+            height:60px;
+            border-radius:8px;
+            border:none;
+            cursor:pointer;
+            background-color:#FF9800;
+        }
+        .anchor-tag-create-button{
+            text-decoration:none;
+            color:white
+
+        }
+        .anchor-tag-participate-button{
+            text-decoration:none;
+            color:white
+        }
+
+    </style>
+
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <div class="bg-img-container">
+        <img class="bg-img" src="images/background-sky-blue.webp">
+        <div class="interface">
+            <div class="interface-div">
+                <div class="interface-title-div">
+                    Hello <img class="celebration-img-class" src="images/celebration-img.webp"> Welcome! Choose what you like to do
+                </div>
+                <button class="create-quiz-button">
+                    <a class="anchor-tag-create-button" href="html_2.html">
+                        CREATE QUIZ
+                    </a>
+                </button>
+                <button class="participate-button">
+                    <a href="html_3.html" class="anchor-tag-participate-button">
+                       PARTICIPATE 
+                    </a>
+                </button>
+
+            </div>
+
+
+        </div>
+    </div>
+    
+
+</body>
